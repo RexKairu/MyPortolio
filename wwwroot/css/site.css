@@ -1,0 +1,264 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+}
+
+body {
+    margin: 20px;
+    min-height: 100vh;
+    background-color: #1a1818;
+    border: 2px solid white;
+    background: linear-gradient(rgba(0,0,0,0.8), rgba(192,20,20,0.5)), url('/images/photos/texture.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.text {
+    font-size: 4em;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 20px;
+    text-shadow: 4px 4px 10px rgba(0, 0, 0, 0.8);
+    background-color: #0f0f0f;
+}
+
+.info,
+.skills,
+.sports {
+    font-size: 2em;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.7);
+}
+
+.applogo {
+    display: flex;
+    margin-top: 20px;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+    .applogo img {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        object-fit: contain;
+        border: 2px solid white;
+        margin-bottom: 50px;
+        transition: transform 0.3s ease, filter 0.3s ease;
+        cursor: pointer;
+    }
+
+        .applogo img:hover {
+            transform: scale(1.1);
+            filter: brightness(1.2);
+        }
+
+.image-row1,
+.image-row2,
+.more-photos {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+    .image-row1 img,
+    .image-row2 img,
+    .more-photos img {
+        width: 250px;
+        max-width: 100%;
+        height: auto;
+        border-radius: 8px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.7), 0 -5px 15px rgba(0, 0, 0, 0.4);
+        margin-bottom: 25px;
+        transition: transform 0.25s ease, box-shadow 0.25s ease;
+        cursor: pointer;
+    }
+
+        .image-row1 img:hover,
+        .image-row2 img:hover,
+        .more-photos img:hover {
+            transform: scale(1.03);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.9), 0 -10px 25px rgba(0, 0, 0, 0.5);
+        }
+
+.lightbox {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.9);
+    justify-content: center;
+    align-items: center;
+}
+
+.lightbox-content {
+    position: relative;
+    max-width: 70%;
+    max-height: 70%;
+    z-index: 999;
+    transition: opacity 0.5s ease;
+    opacity: 1;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.bg-img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    max-width: 60%;
+    max-height: 60%;
+    opacity: 0.15;
+    filter: blur(8px) brightness(0.5);
+    z-index: 998;
+    pointer-events: none;
+    transition: opacity 0.5s ease;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.fade {
+    opacity: 0;
+}
+
+.close {
+    position: absolute;
+    top: 25px;
+    right: 40px;
+    font-size: 40px;
+    cursor: pointer;
+    color: white;
+}
+
+.see-more-container {
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 60px;
+}
+
+.see-more-btn {
+    display: inline-block;
+    padding: 12px 30px;
+    font-size: 18px;
+    color: white;
+    background-color: rgba(255, 255, 255, 0.15);
+    border: 2px solid white;
+    border-radius: 30px;
+    transition: 0.3s ease;
+    backdrop-filter: blur(3px);
+}
+
+    .see-more-btn:hover {
+        background-color: white;
+        color: black;
+        transform: scale(1.05);
+    }
+
+.more-photos {
+    display: none;
+    flex-direction: column;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+    .more-photos.show {
+        display: flex;
+        opacity: 1;
+    }
+
+
+
+.nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 60px;
+    color: white;
+    cursor: pointer;
+    user-select: none;
+    padding: 10px;
+    background: rgba(0,0,0,0.4);
+    border-radius: 50%;
+    transition: background 0.3s;
+    z-index: 1000;
+}
+
+    .nav:hover {
+        background: rgba(255,255,255,0.3);
+    }
+
+#prevImg {
+    left: 30px;
+}
+
+#nextImg {
+    right: 30px;
+}
+
+@media (max-width: 1200px) {
+    .image-row1 img,
+    .image-row2 img,
+    .more-photos img {
+        width: 300px;
+    }
+}
+
+@media (max-width: 768px) {
+    .text {
+        font-size: 2em;
+    }
+
+    .info, .skills, .sports {
+        font-size: 1.5em;
+    }
+
+    .applogo {
+        gap: 30px;
+    }
+
+        .applogo img {
+            width: 100px;
+            height: 100px;
+        }
+
+    .image-row1 img,
+    .image-row2 img,
+    .more-photos img {
+        width: 85%;
+    }
+}

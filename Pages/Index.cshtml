@@ -1,0 +1,76 @@
+﻿@page
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="/css/site.css">
+    <link rel="icon" href="/images/photos/shorter trident logo no bg.png" type="image/png">
+    <script src="/js/site.js" defer></script>
+</head>
+<body>
+
+    <div class="text">KYLE TY GRAPHICS</div>
+
+    <div class="info">
+        I'M KYLE TY, A MULTIMEDIA ARTS STUDENT SPECIALIZING IN GRAPHIC DESIGN. <br>
+        I LOVE TURNING IDEAS INTO VISUALS THAT ARE BOTH CREATIVE AND IMPACTFUL.
+    </div>
+
+    <div class="skills">PROFICIENT IN:</div>
+
+    <div class="applogo">
+        <img src="/images/photos/PS logo.png" alt="Photoshop Logo">
+        <img src="/images/photos/AI logo.png" alt="Illustrator Logo">
+    </div>
+
+    <div class="sports">SOME OF MY WORKS</div>
+
+    <div class="image-row1">
+        <img src="/images/photos/Jimmy butler vs lakers.png" class="zoomable" alt="photo">
+        <img src="/images/photos/curry nov 21, 2025.png" class="zoomable" alt="photo">
+        <img src="/images/photos/lewis hamilton.png" class="zoomable" alt="photo">
+        <img src="/images/photos/jdub game 7 v2.png" class="zoomable" alt="photo">
+    </div>
+
+    <div class="image-row2">
+        <img src="/images/photos/magazine cover.png" class="zoomable" alt="photo">
+        <img src="/images/photos/JORDAN 1.png" class="zoomable" alt="photo">
+        <img src="/images/photos/jordan 1 2nd page.png" class="zoomable" alt="photo">
+        <img src="/images/photos/air jordan 1 LNF v2.png" class="zoomable" alt="photo">
+    </div>
+
+    <div class="see-more-container">
+        <button id="seeMoreBtn" class="see-more-btn">See More</button>
+    </div>
+
+    <div class="more-photos" id="morePhotos">
+        <div class="image-row2">
+            <img src="/images/photos/jdub game 7 v2.png" class="zoomable" alt="photo">
+            <img src="/images/photos/neymar final.png" class="zoomable" alt="photo">
+            <img src="/images/photos/westbrook.png" class="zoomable" alt="photo">
+            <img src="/images/photos/announcement act.png" class="zoomable" alt="photo">
+        </div>
+        <div class="image-row2">
+            <img src="/images/photos/wemby vs mavs.png" class="zoomable" alt="photo">
+            <img src="/images/photos/spurs oct schedule.png" class="zoomable" alt="photo">
+            <img src="/images/photos/inspirational act.png" class="zoomable" alt="photo">
+            <img src="/images/photos/Lando norris las vegas p2.png" class="zoomable" alt="photo">
+        </div>
+    </div>
+
+    <div id="lightbox" class="lightbox">
+        <span id="closeLightbox" class="close">&times;</span>
+        <img id="backgroundPrev" class="bg-img">
+        <img id="backgroundNext" class="bg-img">
+        <img id="lightboxImg" class="lightbox-content fade">
+        <span id="prevImg" class="nav">&lt;</span>
+        <span id="nextImg" class="nav">&gt;</span>
+    </div>
+
+</body>
+</html>
